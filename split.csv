@@ -1,0 +1,5 @@
+transaction_id,timestamp,sender_account,receiver_account,amount,channel,city,sender_account_age_days
+D01,2026-11-01 14:00:00,A,B,180000,web,Актобе,55
+D02,2026-11-01 14:02:00,A,C,320000,web,Актобе,55
+D03,2026-11-01 14:04:00,B,D,176000,mobile,Актобе,90
+D04,2026-11-01 14:07:00,C,D,314000,mobile,Актобе,63
